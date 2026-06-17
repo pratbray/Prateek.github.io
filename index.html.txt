@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Name | MBA-BM Candidate at XIMB</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            scroll-behavior:smooth;
+        }
+
+        body{
+            font-family:'Poppins',sans-serif;
+            line-height:1.7;
+            color:#333;
+            background:#f8fafc;
+        }
+
+        .container{
+            width:90%;
+            max-width:1100px;
+            margin:auto;
+        }
+
+        /* Navbar */
+        nav{
+            position:fixed;
+            width:100%;
+            top:0;
+            background:white;
+            box-shadow:0 2px 10px rgba(0,0,0,0.08);
+            z-index:1000;
+        }
+
+        nav .container{
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            padding:18px 0;
+        }
+
+        .logo{
+            font-size:1.4rem;
+            font-weight:700;
+            color:#1e3a8a;
+        }
+
+        nav ul{
+            list-style:none;
+            display:flex;
+            gap:25px;
+        }
+
+        nav ul li a{
+            text-decoration:none;
+            color:#333;
+            font-weight:500;
+        }
+
+        nav ul li a:hover{
+            color:#2563eb;
+        }
+
+        /* Hero */
+        .hero{
+            min-height:100vh;
+            display:flex;
+            align-items:center;
+            text-align:center;
+            background:linear-gradient(135deg,#1e3a8a,#2563eb);
+            color:white;
+        }
+
+        .hero h1{
+            font-size:3rem;
+            margin-bottom:15px;
+        }
+
+        .hero h2{
+            font-weight:400;
+            margin-bottom:20px;
+        }
+
+        .hero p{
+            max-width:750px;
+            margin:auto;
+        }
+
+        .btn{
+            display:inline-block;
+            margin-top:25px;
+            padding:12px 30px;
+            background:white;
+            color:#2563eb;
+            text-decoration:none;
+            border-radius:30px;
+            font-weight:600;
+        }
+
+        /* Sections */
+        section{
+            padding:90px 0;
+        }
+
+        .section-title{
+            text-align:center;
+            margin-bottom:50px;
+        }
+
+        .section-title h2{
+            font-size:2.2rem;
+            color:#1e3a8a;
+        }
+
+        .card{
+            background:white;
+            padding:25px;
+            border-radius:15px;
+            box-shadow:0 4px 15px rgba(0,0,0,0.08);
+            margin-bottom:20px;
+        }
+
+        /* Education */
+        .timeline{
+            display:grid;
+            gap:20px;
+        }
+
+        /* Profile */
+        .profile-grid{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+            gap:20px;
+        }
+
+        .profile-box{
+            background:white;
+            padding:25px;
+            text-align:center;
+            border-radius:15px;
+            box-shadow:0 4px 15px rgba(0,0,0,0.08);
+        }
+
+        .profile-box h3{
+            color:#2563eb;
+            font-size:2rem;
+        }
+
+        /* Skills */
+        .skills{
+            display:flex;
+            flex-wrap:wrap;
+            gap:12px;
+            justify-content:center;
+        }
+
+        .skill{
+            background:#2563eb;
+            color:white;
+            padding:10px 18px;
+            border-radius:25px;
+        }
+
+        /* Footer */
+        footer{
+            background:#0f172a;
+            color:white;
+            text-align:center;
+            padding:30px 0;
+        }
+
+        @media(max-width:768px){
+            nav ul{
+                display:none;
+            }
+
+            .hero h1{
+                font-size:2.2rem;
+            }
+
+            .hero h2{
+                font-size:1.1rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="container">
+            <div class="logo">Your Name</div>
+
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#achievements">Achievements</a></li>
+                <li><a href="#interests">Interests</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1>Your Name</h1>
+
+            <h2>
+                MBA-BM Candidate at XIMB |
+                Former Civil Engineer at L&T |
+                Merit Scholar
+            </h2>
+
+            <p>
+                From Civil Engineering to Business Management —
+                passionate about leadership, continuous learning,
+                strategic thinking, and creating meaningful impact.
+            </p>
+
+            <a href="#about" class="btn">Know More</a>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about">
+        <div class="container">
+
+            <div class="section-title">
+                <h2>About Me</h2>
+            </div>
+
+            <div class="card">
+                <p>
+                    Hello! I am currently pursuing the MBA-BM programme
+                    at Xavier Institute of Management, Bhubaneswar (XIMB).
+                    Born and brought up in Bhubaneswar, Odisha, I have
+                    consistently maintained a strong academic profile of
+                    9/9/8 throughout my educational journey.
+                </p>
+
+                <br>
+
+                <p>
+                    I completed my schooling till Class X from DAV Public
+                    School, Unit-8, Bhubaneswar and pursued my higher
+                    secondary education from ODM Public School,
+                    Bhubaneswar.
+                </p>
+
+                <br>
+
+                <p>
+                    I earned my B.Tech in Civil Engineering from Odisha
+                    University of Technology & Research (OUTR),
+                    Bhubaneswar, where I was awarded a Merit Scholarship
+                    during all four years of my degree.
+                </p>
+
+                <br>
+
+                <p>
+                    Following graduation, I joined Larsen & Toubro (L&T)
+                    through campus placements and worked as a Civil
+                    Engineer. The experience helped me develop strong
+                    analytical, project management, and teamwork skills.
+                </p>
+
+                <br>
+
+                <p>
+                    Outside academics and work, I enjoy brisk walking,
+                    badminton, cricket, and exploring opportunities for
+                    personal and professional growth.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Academic Profile -->
+    <section id="achievements">
+        <div class="container">
+
+            <div class="section-title">
+                <h2>Academic Profile</h2>
+            </div>
+
+            <div class="profile-grid">
+
+                <div class="profile-box">
+                    <h3>9</h3>
+                    <p>Class X</p>
+                </div>
+
+                <div class="profile-box">
+                    <h3>9</h3>
+                    <p>Class XII</p>
+                </div>
+
+                <div class="profile-box">
+                    <h3>8</h3>
+                    <p>B.Tech CGPA</p>
+                </div>
+
+                <div class="profile-box">
+                    <h3>4 Years</h3>
+                    <p>Merit Scholarship Holder</p>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education">
+        <div class="container">
+
+            <div class="section-title">
+                <h2>Education</h2>
+            </div>
+
+            <div class="timeline">
+
+                <div class="card">
+                    <h3>MBA - Business Management</h3>
+                    <p><strong>XIMB, Bhubaneswar</strong></p>
+                    <p>Currently Pursuing</p>
+                </div>
+
+                <div class="card">
+                    <h3>B.Tech in Civil Engineering</h3>
+                    <p><strong>Odisha University of Technology & Research</strong></p>
+                    <p>Merit Scholarship Holder (All 4 Years)</p>
+                </div>
+
+                <div class="card">
+                    <h3>Class XI & XII</h3>
+                    <p><strong>ODM Public School, Bhubaneswar</strong></p>
+                </div>
+
+                <div class="card">
+                    <h3>Class X</h3>
+                    <p><strong>DAV Public School, Unit-8, Bhubaneswar</strong></p>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience">
+        <div class="container">
+
+            <div class="section-title">
+                <h2>Professional Experience</h2>
+            </div>
+
+            <div class="card">
+
+                <h3>Civil Engineer</h3>
+                <h4>Larsen & Toubro (L&T)</h4>
+
+                <br>
+
+                <ul>
+                    <li>Joined through campus placements after graduation.</li>
+                    <li>Worked on engineering and infrastructure projects.</li>
+                    <li>Developed project management and execution skills.</li>
+                    <li>Collaborated with multidisciplinary teams.</li>
+                    <li>Gained practical exposure to large-scale operations.</li>
+                    <li>Built leadership and problem-solving capabilities.</li>
+                </ul>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Skills -->
+    <section>
+        <div class="container">
+
+            <div class="section-title">
+                <h2>Skills & Strengths</h2>
+            </div>
+
+            <div class="skills">
+                <div class="skill">Leadership</div>
+                <div class="skill">Project Management</div>
+                <div class="skill">Teamwork</div>
+                <div class="skill">Communication</div>
+                <div class="skill">Problem Solving</div>
+                <div class="skill">Strategic Thinking</div>
+                <div class="skill">Analytical Skills</div>
+                <div class="skill">Time Management</div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Interests -->
+    <section id="interests">
+        <div class="container">
+
+            <div class="section-title">
+                <h2>Interests & Hobbies</h2>
+            </div>
+
+            <div class="card">
+                <ul>
+                    <li>Brisk Walking</li>
+                    <li>Badminton</li>
+                    <li>Cricket</li>
+                    <li>Reading & Self Development</li>
+                    <li>Business and Management</li>
+                    <li>Infrastructure & Development</li>
+                </ul>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+        <div class="container">
+
+            <div class="section-title">
+                <h2>Contact</h2>
+            </div>
+
+            <div class="card">
+                <p><strong>Email:</strong> your.email@example.com</p>
+                <p><strong>Phone:</strong> +91 XXXXXXXXXX</p>
+                <p><strong>Location:</strong> Bhubaneswar, Odisha, India</p>
+                <p><strong>LinkedIn:</strong> Add your LinkedIn profile link</p>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>© 2026 Your Name | MBA-BM Candidate at XIMB</p>
+        </div>
+    </footer>
+
+</body>
+</html>
